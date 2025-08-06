@@ -10,7 +10,7 @@ const Experience = () => {
             <div className="experienceContainer">
                 <div className="experianceCards">
                     <h2 className=''>Innovapptive Inc.</h2>
-                    <span>January 2023 – July 2023</span>
+                    <span>January 2023 – January 2024</span>
                     <p className={`${lexend.className}`}>I worked as a Web Developer at Innovaptive Global Solutions, Hyderabad from January 2023 to July 2023. During this time, I developed responsive web applications, ensuring optimal performance and user experiences. I collaborated with teams, implemented modern UI/UX designs, and resolved technical issues to enhance functionality and user satisfaction.</p>
 
                 </div>
